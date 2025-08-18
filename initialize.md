@@ -3,7 +3,7 @@
 - Goal: Generate a **static**, single-page event website with no sections or anchor navigation.
 - Files: `index.html`, `styles.css`, optional `/assets/` for images.
 - Tech: HTML5 + CSS3 + vanilla JS (only if truly needed).
-- Fonts: **Source Serif** only, loaded via Google Fonts `<link>` in `<head>`.
+- Fonts: **Cooper Hewitt** only, loaded via Google Fonts `<link>` in `<head>`.
 - Colors: Use the CSS variables defined in **Design Tokens** below.
 - Style constraints: square corners (0px radii), small shadows, no animations or transitions.
 - Layout: single continuous flow (header → key details → CTA → footer).
